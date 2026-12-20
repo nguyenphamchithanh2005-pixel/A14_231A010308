@@ -1,0 +1,23 @@
+# Gradle / Android Studio
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+!release/*.apk
+
+# BÍ MẬT: không bao giờ đưa kho khóa và mật khẩu lên GitHub
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+keystore.properties
+*.jks

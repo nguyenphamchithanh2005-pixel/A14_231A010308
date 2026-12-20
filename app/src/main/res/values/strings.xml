@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MSSV: 231A010308 – Nguyễn Phạm Chí Thành -->
+    <string name="app_name">A14 Tính điểm – 231A010308</string>
+    <string name="mo_ta">Nhập các điểm thành phần, cách nhau bằng dấu phẩy hoặc khoảng trắng.</string>
+    <string name="hint_diem">8.5 7 9.25 4</string>
+    <string name="nut_tinh">Tính</string>
+    <string name="chua_tinh">Kết quả sẽ hiện ở đây.</string>
+    <string name="chua_nhap">Bạn chưa nhập điểm nào.</string>
+    <string name="khong_co_so_hop_le">Không đọc được số nào từ chuỗi đã nhập.</string>
+    <string name="trung_binh">Trung bình</string>
+    <string name="xep_loai">Xếp loại</string>
+    <string name="ti_le_dat">Tỉ lệ đạt</string>
+    <string name="loi_du_lieu">Lỗi dữ liệu: %1$s</string>
+</resources>

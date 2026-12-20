@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.A14_231A010308" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#0F2A3F</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#D7E8F5</item>
+        <item name="colorOnPrimaryContainer">#0F2A3F</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+</resources>
